@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Support ChordWave — free, open-source stem separation and chord transcription in your browser." />
+    <meta name="theme-color" content="#131417" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <link rel="canonical" href="https://chordwave.ichinaski.com/donate/" />
+    <title>Donate — ChordWave</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg-0: #131417;
+        --bg-1: #1b1d22;
+        --bg-2: #24272f;
+        --bg-3: #2e323c;
+        --border: #2f333d;
+        --text-0: #eef0f4;
+        --text-1: #a4acb9;
+        --text-2: #6d7583;
+        --accent: #3b82f6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        background: var(--bg-0);
+        color: var(--text-0);
+        font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', system-ui, sans-serif;
+        font-size: 14px;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 32px 20px;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 440px;
+        background: var(--bg-1);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 28px 26px 24px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+      }
+
+      .hero h1 {
+        margin: 0;
+        font-size: 21px;
+        font-weight: 650;
+        letter-spacing: -0.01em;
+      }
+
+      .hero p {
+        margin: 0;
+        color: var(--text-1);
+        font-size: 13.5px;
+        text-wrap: balance;
+      }
+
+      .options {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .option {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 13px 15px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--bg-2);
+        color: var(--text-0);
+        text-decoration: none;
+        transition: background 0.14s, border-color 0.14s, transform 0.1s;
+      }
+
+      .option:hover,
+      .option:focus-visible {
+        background: var(--bg-3);
+        border-color: var(--accent);
+        outline: none;
+      }
+
+      .option-main {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        min-width: 0;
+      }
+
+      .option-title {
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .option-sub {
+        font-size: 12px;
+        color: var(--text-1);
+      }
+
+      .option-arrow {
+        color: var(--text-2);
+        flex-shrink: 0;
+        transition: color 0.14s, transform 0.14s;
+      }
+
+      .option:hover .option-arrow,
+      .option:focus-visible .option-arrow {
+        color: var(--text-0);
+        transform: translateX(2px);
+      }
+
+      .note {
+        margin: -6px 0 0;
+        text-align: center;
+        font-size: 12px;
+        color: var(--text-2);
+      }
+
+      .footer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding-top: 14px;
+        border-top: 1px solid var(--border);
+        font-size: 12px;
+        color: var(--text-2);
+      }
+
+      .footer a {
+        color: var(--text-1);
+        text-decoration: none;
+        transition: color 0.12s;
+      }
+
+      .footer a:hover,
+      .footer a:focus-visible {
+        color: var(--text-0);
+        outline: none;
+      }
+
+      .sep {
+        opacity: 0.45;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="hero">
+        <svg width="36" height="36" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="12" width="3.6" height="8" rx="1.8" fill="currentColor" />
+          <rect x="8.1" y="7" width="3.6" height="18" rx="1.8" fill="currentColor" />
+          <rect x="14.2" y="2" width="3.6" height="28" rx="1.8" fill="#E8452C" />
+          <rect x="20.3" y="6" width="3.6" height="20" rx="1.8" fill="currentColor" />
+          <rect x="26.4" y="11" width="3.6" height="10" rx="1.8" fill="currentColor" />
+        </svg>
+        <h1>Donate to ChordWave</h1>
+        <p>
+          ChordWave is free, open source, and runs entirely in your browser — no accounts, no ads, and no tracking.
+          If it has saved you time learning a song, a donation helps keep it going.
+        </p>
+      </div>
+
+      <div class="options">
+        <a class="option" href="https://ko-fi.com/ichinaski" target="_blank" rel="noopener noreferrer">
+          <span class="option-main">
+            <span class="option-title">Donate via Ko-fi</span>
+            <span class="option-sub">Card, Apple Pay, or Google Pay · No account required</span>
+          </span>
+          <svg class="option-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+
+        <a class="option" href="https://paypal.me/ichinaski" target="_blank" rel="noopener noreferrer">
+          <span class="option-main">
+            <span class="option-title">Donate via PayPal</span>
+            <span class="option-sub">PayPal account or card</span>
+          </span>
+          <svg class="option-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+
+      <p class="note">Any amount is appreciated — thank you.</p>
+
+      <footer class="footer">
+        <a href="../">Back to ChordWave</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="https://github.com/ichinaski/chordwave" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </footer>
+    </main>
+  </body>
+</html>

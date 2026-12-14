@@ -1,0 +1,7 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "chordwave",
+  "compatibility_date": "2026-12-14",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "chordwave.ichinaski.com", "custom_domain": true }]
+}

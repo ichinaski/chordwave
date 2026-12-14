@@ -1,0 +1,40 @@
+{
+  "name": "chordwave",
+  "version": "0.1.0",
+  "description": "Standalone browser app for transcribing songs from recordings: WebGPU stem separation, tempo & bar grid detection, chord & key detection, looping with pitch/speed control, per-track EQ, and audio/project export.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build && node scripts/check-dist.mjs",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "export-models": "uv run scripts/export_models.py",
+    "e2e": "node scripts/e2e_test.mjs",
+    "postinstall": "node scripts/copy-ort.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "lucide-react": "^0.468.0",
+    "mp4-muxer": "^5.1.4",
+    "onnxruntime-web": "^1.31.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "signalsmith-stretch": "^1.2.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.66.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^3.0.5",
+    "wrangler": "4.173.1"
+  }
+}
